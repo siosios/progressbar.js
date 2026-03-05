@@ -4,7 +4,7 @@ certifi==2015.11.20.1
 click==6.2
 Jinja2==2.8
 livereload==2.4.1
-Markdown==2.6.5
+Markdown==3.8.1
 MarkupSafe==0.23
 mdx-sections==0.1
 mkdocs==0.15.3
